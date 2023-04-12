@@ -1,5 +1,3 @@
-# Getting Started
-
 Here are a list of steps to get you started on this project:
 
 1. Check that you have at least the requirements defined in the [README](https://github.com/kennethjmyers/Top-Reddit-Posts/blob/main/README.md). This includes installing AWS CLI v2 which is needed in coming steps. You can make substitutions to these but these were what I built my project with.
