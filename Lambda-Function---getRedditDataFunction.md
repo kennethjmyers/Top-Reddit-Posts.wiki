@@ -40,7 +40,7 @@ The code for the Lambda Function to retrieve Reddit data can be found [here](htt
 }
 ```
 9. Going back to the lambda function, you can now run a test and see if it can run successfully. If there is an error then you will need to debug that but if it is successful then you will be able to continue to the last step.
-10. The last step is to create the trigger that will run the lambda function periodically. In the **Function Overview** of the lambda function, click "Add Trigger" and on the next page under "Select a Source" choose "EventBridge". Create a new rule, give it a name and description, and under "Schedule expression" put `rate(1 minute)`. This is essentially a cron job that will now trigger the lambda function every minute. Click add and your lambda function will start working!
+10. The last step is to create the trigger that will run the lambda function periodically. In the **Function Overview** of the lambda function, click "Add Trigger" and on the next page under "Select a Source" choose "EventBridge". Create a new rule, give it a name and description, and under "Schedule expression" put `rate(1 minute)`. This is essentially a cron job that will now trigger the lambda function every minute. Click add and your lambda function will start working! ![](https://github.com/kennethjmyers/Top-Reddit-Posts/blob/main/images/lambda_function_setup.png)
 
 Additional notes:
 
